@@ -8,7 +8,7 @@ import java.util.Scanner;
 
             System.out.println("Ingresa el radio del circulo: ");
             radio = scanner.nextDouble();
-
-
+            area = PI * (radio * radio); 
+            System.out.println("El area de ciculo es: " + area);
         }
     }
