@@ -1,12 +1,12 @@
 import java.util.Scanner;
-public class dias{
-    public String void main(Stirng []args){
+public class Dias {
+    public static void main(String []args){
 
-        Scanner scanner = new scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
     
-    System.out.println("Ingresa un numero")
+    System.out.println("Ingresa un numero");
 
-    int numero = scanner nextInt();
+    int numero = scanner.nextInt();
 
     if(numero == 1){
         System.out.println("Monday");
@@ -14,4 +14,17 @@ public class dias{
         System.out.println("Tuesday ");
     }else if(numero == 3){
         System.out.println("Wednesday ");
+    }else if(numero == 4){
+        System.out.println("Thursday ");
+    }else if(numero == 5){
+        System.out.println("Friday ");
+    }else if(numero == 6){
+        System.out.println("Saturday ");
+    }else if(numero == 7){
+        System.out.println("Sunday "); 
+    }
+    scanner.close();
+
+    }
     
+} 
